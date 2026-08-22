@@ -2,25 +2,17 @@
 
 ## Ce qu'il faut installer
 
-Trois outils travaillent ensemble :
-
-1. **Python** — déjà présent (3.13).
-2. **Manim** — bibliothèque qui décrit l'animation en Python. Installé dans ce projet.
-3. **FFmpeg** — assemble les images en vidéo. Installé via `winget`.
-4. **LaTeX (MiKTeX)** — déjà présent chez toi. Manim s'en sert pour les formules (`MathTex`).
-
-Si tu réinstalles plus tard sur une autre machine :
+1. **Python** 
+2. **Manim**
+3. **FFmpeg** 
+4. **LaTeX (MiKTeX)**
 
 ```powershell
 python -m pip install manim
 winget install --id Gyan.FFmpeg -e --accept-package-agreements --accept-source-agreements
 ```
 
-Ferme puis rouvre le terminal après l'installation de FFmpeg, pour que le `PATH` soit à jour.
-
 ## Comment Manim fonctionne
-
-Tu n'édites pas une timeline comme dans un logiciel de montage. Tu écris une **scène** : une classe Python qui hérite de `Scene`. Dans `construct`, chaque `self.play(...)` est une animation, chaque `self.wait(...)` une pause.
 
 ```python
 from manim import *
