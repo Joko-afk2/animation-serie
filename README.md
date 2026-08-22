@@ -56,9 +56,8 @@ manim -pql series_sommes_partielles.py SommesPartielles
 manim -pqh series_sommes_partielles.py SommesPartielles
 ```
 
-La version 1080p est écrite dans :
-
-`media/videos/series_sommes_partielles/1080p60/SommesPartielles.mp4`
+La version 1080p rendue est aussi copiée dans `output/SommesPartielles_1080p.mp4`.
+Le cache de rendu reste dans `media/videos/series_sommes_partielles/1080p60/`.
 
 Options utiles :
 
